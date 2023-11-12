@@ -1,12 +1,12 @@
 My own Protocol for Response / Request
 
-<Command>
+* Command
 ADD - Execute add operation on two integers received from the client
 SUB - Execute subtraction operation on two integers received from the client
 MUL - Execute multiplication operation on two integers received from the client
 DIV - Execute division operation on two integers received from the client
 
-<Response>
+* Response
 401 variable type
 - Error occurred when the expression contains non integer elements
 402 too many
